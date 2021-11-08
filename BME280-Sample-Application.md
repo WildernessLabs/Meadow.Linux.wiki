@@ -1,4 +1,4 @@
-## Running with `Docker` or `podman`
+## Running Inside a Container
 
 One powerful way to use Meadow for Linux is inside of a Container.  The BME280 sample application has examples of how to run with `docker/podman` or `docker-compose`.
 
