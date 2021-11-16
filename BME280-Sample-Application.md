@@ -13,7 +13,7 @@ You can use the Wilderness Labs pre-built example in one of two ways:
 - Enable the I2C interface on the device using `raspi-config`
 - Run the following on the device:
 ```
-$ docker run --device /dev/i2c-1 wildernesslabs/bme280-sample .
+$ docker run --device /dev/i2c-1 wildernesslabs/bme280-sample:0.2 .
 ```
 
 ### `docker-compose`
